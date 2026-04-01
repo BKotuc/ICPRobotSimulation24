@@ -1,0 +1,397 @@
+{
+    "arenaSize": {
+        "height": 800,
+        "width": 800
+    },
+    "obstacles": [
+        {
+            "height": 100,
+            "width": 100,
+            "x": 0,
+            "y": 0
+        },
+        {
+            "height": 100,
+            "width": 100,
+            "x": 700,
+            "y": 0
+        },
+        {
+            "height": 100,
+            "width": 100,
+            "x": 350,
+            "y": 700
+        }
+    ],
+    "robots": [
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -128.3322669403965,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 64.51511445509315,
+            "y": 660.1006038523601
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -128.8308529242628,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 572.0545592985933,
+            "y": 135.78169361993196
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -125.7292802736457,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 253.83612103643122,
+            "y": 628.9679255782956
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -178.17691236724414,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 179.83865265835658,
+            "y": 561.5035053588257
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -140.7815024721673,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 295.17659949227567,
+            "y": 555.0070306293438
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -118.12787238045354,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 63.729808241004896,
+            "y": 195.90371545211917
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -130.6558255599936,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 154.81638375498267,
+            "y": 683.6256801094306
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -135.44821134105922,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 577.4876690798162,
+            "y": 385.2092490320932
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -105.16353779240974,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 49.51088935459877,
+            "y": 554.3574377585383
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -230.07059355681747,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 452.31533809849816,
+            "y": 492.95703007144704
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -296.5674692090327,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 735.0095082154693,
+            "y": 664.078715441063
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -127.1275279368055,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 307.4852956414598,
+            "y": 732.2836641486216
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -145.62410842392262,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 253.5671208730429,
+            "y": 451.3809438525397
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -229.40106204607048,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 599.9394666750563,
+            "y": 751.9547900881232
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -253.94413399377143,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 664.661251219893,
+            "y": 477.84267369851983
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -184.8475089643393,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 410.7721708382025,
+            "y": 646.2227750436066
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -214.6901177973453,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 518.5275774950063,
+            "y": 680.3691649074416
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -122.81515271123187,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 296.2194015397637,
+            "y": 261.1194484424326
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -247.9995157757619,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 740.1263714301579,
+            "y": 507.6166904267573
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -194.6269306938779,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 734.4221890679202,
+            "y": 584.8540971039059
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -161.11083748888396,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 686.0976412635298,
+            "y": 339.5477726181322
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -173.86210879463852,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 621.7021481417951,
+            "y": 567.0475424227345
+        },
+        {
+            "angle": 25,
+            "detectionLength": 45,
+            "orientation": 231.21156848241566,
+            "radius": 30,
+            "rotationDirection": false,
+            "x": 455.37599619571324,
+            "y": 342.1856863266292
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -140.4998726987855,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 753.9530693693936,
+            "y": 411.561630429613
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -184.1297684420045,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 382.99048077350386,
+            "y": 554.4815167138892
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -121.02770095017871,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 752.4767345881414,
+            "y": 207.95108126334642
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -143.507616561032,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 345.81636061634856,
+            "y": 406.2404419884433
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -229.40975999008273,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 712.6250056911709,
+            "y": 752.620558226901
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -151.4965441094522,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 569.5025896510533,
+            "y": 474.75732095246434
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -75.25790905830242,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 531.3963737697213,
+            "y": 563.0232460440221
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -93.40522386632718,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 603.6735086297274,
+            "y": 659.4098803932068
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -43.92171424759804,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 550.635404139639,
+            "y": 40.378926347603496
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -53.59075549876512,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 322.57060768560166,
+            "y": 189.4767902227797
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -9.854999239143773,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 246.02726729206768,
+            "y": 326.8076651608776
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -4.500547988307483,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 44.95192973764834,
+            "y": 377.35309188423093
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -17.127617428118608,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 663.3182685582502,
+            "y": 235.77408027685476
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -14.461385138949172,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 589.0682253827222,
+            "y": 289.5082812759515
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -12.375710055316102,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 62.7350490379376,
+            "y": 741.8175302282369
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -3.9101700923149565,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 108.95666142354372,
+            "y": 331.87417358027034
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": -0.08726646259971649,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 372.68774699394953,
+            "y": 63.43787950846476
+        },
+        {
+            "angle": 25,
+            "detectionLength": 35,
+            "orientation": 0.42037331518415616,
+            "radius": 20,
+            "rotationDirection": true,
+            "x": 149.8241639459832,
+            "y": 60.17213485952902
+        }
+    ]
+}

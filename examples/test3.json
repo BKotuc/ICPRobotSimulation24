@@ -1,0 +1,83 @@
+{
+    "arenaSize": {
+        "height": 800,
+        "width": 800
+    },
+    "obstacles": [
+        {
+            "height": 50,
+            "width": 50,
+            "x": 210,
+            "y": 200
+        },
+        {
+            "height": 50,
+            "width": 50,
+            "x": 535,
+            "y": 200
+        },
+        {
+            "height": 50,
+            "width": 50,
+            "x": 210,
+            "y": 525
+        },
+        {
+            "height": 50,
+            "width": 50,
+            "x": 535,
+            "y": 525
+        },
+        {
+            "height": 50,
+            "width": 50,
+            "x": 0,
+            "y": 0
+        },
+        {
+            "height": 50,
+            "width": 50,
+            "x": 750,
+            "y": 0
+        },
+        {
+            "height": 50,
+            "width": 50,
+            "x": 750,
+            "y": 750
+        },
+        {
+            "height": 50,
+            "width": 50,
+            "x": 0,
+            "y": 750
+        },
+        {
+            "height": 50,
+            "width": 50,
+            "x": 365,
+            "y": 352
+        }
+    ],
+    "robots": [
+        {
+            
+            "angle": 25,
+            "rotationDirection": true,
+            "detectionLength": 35,
+            "orientation": -65.9734457253862,
+            "radius": 20,
+            "x": 357.2621761096442,
+            "y": 757.7232933200737
+        },
+        {
+            "angle": 25,
+            "rotationDirection": true,
+            "detectionLength": 35,
+            "orientation": -62.96877497738055,
+            "radius": 20,
+            "x": 570.1299537543321,
+            "y": 44.42100125482794
+        }
+    ]
+}
